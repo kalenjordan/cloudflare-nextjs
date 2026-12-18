@@ -12,7 +12,10 @@
 		"deploy": "npm run pages:build && wrangler pages deploy"
 	},
 	"dependencies": {
+		"@auth/d1-adapter": "^1.8.0",
+		"@opennextjs/cloudflare": "^0.6.6",
 		"next": "15.2.1",
+		"next-auth": "^5.0.0-beta.25",
 		"react": "^19.0.0",
 		"react-dom": "^19.0.0"
 	},
@@ -21,6 +24,7 @@
 		"@cloudflare/workers-types": "^4.20250327.0",
 		"@eslint/eslintrc": "^3",
 		"@tailwindcss/postcss": "^4",
+		"@types/react": "19.0.12",
 		"eslint": "^9",
 		"eslint-config-next": "15.2.1",
 		"tailwindcss": "^4",
